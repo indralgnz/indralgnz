@@ -1,3 +1,13 @@
+<h1 align="center">INDRA WIYANSYAH</h1>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&pause=1000&color=FF0000&center=true&vCenter=true&width=750&lines=ASPIRING+FULL+STACK+DEVELOPER;FRONTEND+%26+BACKEND+EXPLORER;BUILDING+PROJECTS+AND+LEARNING+EVERY+DAY" alt="Typing SVG" />
+</div>
+
+
+
+
+
 About Me:
 Aspiring Full Stack Developer based in Medan, Indonesia. I'm a Computer Science graduate passionate about building functional web and mobile applications—from clean user interfaces to integrating backend services. While I'm still early in my development journey, I enjoy turning ideas into real projects, troubleshooting problems, and learning something new with every line of code.<br><br>What I'm Working On & Exploring<br>- Building responsive web catalogs and landing pages using **React**, **Vite**, and **Supabase**<br>- Learning backend fundamentals, databases, and full-stack workflows<br>- Experimenting with Android mobile app development (APK projects)<br>- Creating simple, practical websites for small businesses and local communities
 
