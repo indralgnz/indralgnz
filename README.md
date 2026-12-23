@@ -1,4 +1,4 @@
-<h1 align="center">INDRA WIYANSYAH</h1>
+<h1 align="center">Hi, I'm INDRA WIYANSYAH</h1>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&pause=1000&color=FF0000&center=true&vCenter=true&width=750&lines=ASPIRING+FULL+STACK+DEVELOPER;FRONTEND+%26+BACKEND+EXPLORER;BUILDING+PROJECTS+AND+LEARNING+EVERY+DAY" alt="Typing SVG" />
