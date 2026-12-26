@@ -7,7 +7,7 @@
 
 
 About Me:
-Aspiring Full Stack Developer based in Medan, Indonesia. I'm a Computer Science graduate passionate about building functional web and mobile applications—from clean user interfaces to integrating backend services. While I'm still early in my development journey, I enjoy turning ideas into real projects, troubleshooting problems, and learning something new with every line of code.<br><br>What I'm Working On & Exploring<br>- Building responsive web catalogs and landing pages using **React**, **Vite**, and **Supabase**<br>- Learning backend fundamentals, databases, and full-stack workflows<br>- Experimenting with Android mobile app development (APK projects)<br>- Creating simple, practical websites for small businesses and local communities.
+Aspiring Full Stack Developer based in Medan, Indonesia. I'm a Computer Science graduate passionate about building functional web and mobile applications—from clean user interfaces to integrating backend services. While I'm still early in my development journey, I enjoy turning ideas into real projects, troubleshooting problems, and learning something new with every line of code.<br><br>What I'm Working On & Exploring<br>- Building responsive web catalogs and landing pages using **React**, **Vite**, and **Supabase**<br>- Learning backend fundamentals, databases, and full-stack workflows<br>- Experimenting with Android mobile app development (APK projects)<br>- Creating simple, practical websites for small businesses and local communities
 
 
 # 💻 Tech Stack:
